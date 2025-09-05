@@ -1,0 +1,13 @@
+
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- Concentric circles -->
+  <circle cx="24" cy="24" r="22" stroke="#3385ff" stroke-width="1.5" opacity="0.2" fill="none" />
+  <circle cx="24" cy="24" r="18" stroke="#3385ff" stroke-width="1.5" opacity="0.3" fill="none" />
+  <circle cx="24" cy="24" r="14" stroke="#3385ff" stroke-width="1.5" opacity="0.5" fill="none" />
+  <circle cx="24" cy="24" r="10" stroke="#3385ff" stroke-width="1.5" opacity="0.7" fill="none" />
+  <circle cx="24" cy="24" r="6" stroke="#3385ff" stroke-width="1.5" opacity="0.9" fill="none" />
+  <circle cx="24" cy="24" r="2" fill="#3385ff" />
+  
+  <!-- Triangular cut-out at the bottom -->
+  <path d="M24 24 L14 38 L34 38 Z" fill="white" stroke="white" stroke-width="1.5" />
+</svg>
